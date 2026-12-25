@@ -1,0 +1,50 @@
+name: mushaf_mufassar
+description: "المصحف المفسَّر — Quran reader with built-in tafsir and home-screen widgets."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ">=2.3.0 <3.0.0"
+  home_widget: ">=0.7.0 <1.0.0"
+  scrollable_positioned_list: ^0.3.8
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+  fonts:
+    - family: AmiriQuran
+      fonts:
+        - asset: assets/fonts/AmiriQuran-Regular.ttf
+    - family: Amiri
+      fonts:
+        - asset: assets/fonts/Amiri-Bold.ttf
+          weight: 700
+    - family: ReemKufi
+      fonts:
+        - asset: assets/fonts/ReemKufi-SemiBold.ttf
+          weight: 600
+    - family: Plex
+      fonts:
+        - asset: assets/fonts/Plex-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Plex-SemiBold.ttf
+          weight: 600
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/icon.png"
+  adaptive_icon_background: "#1B2A4A"
+  adaptive_icon_foreground: "assets/icon/icon_fg.png"
+  min_sdk_android: 21

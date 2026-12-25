@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_empty">افتح التطبيق مرة لتجهيز الويدجت</string>
+    <string name="widget_img_desc">ويدجت المصحف المفسَّر</string>
+    <string name="ayah_widget_label">آية اليوم</string>
+    <string name="ayah_widget_desc">آية جديدة كل يوم مع معناها من التفسير الميسّر</string>
+    <string name="progress_widget_label">نجمة الختمة</string>
+    <string name="progress_widget_desc">تقدّمك في الختمة واختصار لآخر آية قرأتها</string>
+</resources>
